@@ -179,11 +179,11 @@ part of it:
 ## Credits
 
 Several features follow the behavior of the
-[NOLF Modernizer](https://github.com/haekb/nolf1-modernizer) by its authors,
-re-implemented for Visual C++ 2005 and legacy Windows: the framerate cap, FPS
-counter and console. The Shift+Esc console
+[NOLF Modernizer](https://github.com/haekb/nolf1-modernizer) by
+HeyThereCoffeee, re-implemented for Visual C++ 2005 and legacy Windows: the
+framerate cap, FPS counter and console. The Shift+Esc console
 shortcut, right-click popup closing, per-weapon ammo memory and the scope
-borders for sunglasses zoom are taken from its
+borders for sunglasses zoom are taken from DanielGibson's
 [pull request #55](https://github.com/haekb/nolf1-modernizer/pull/55). The
 crouch toggle follows
 [NOLF Modernizer w/ Crouch Toggle](https://www.moddb.com/games/no-one-lives-forever/downloads/nolf-modernizer-with-crouch-toggle-v10)
