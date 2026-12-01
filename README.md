@@ -8,7 +8,7 @@
 <p align="center">
   <a href="#requirements"><img alt="Platform: Windows 98 SE to 11 (x86)" src="https://img.shields.io/badge/platform-Windows%2098%20SE%20to%2011%20(x86)-0078D4?style=flat-square&labelColor=30363d"></a>
   <a href="LICENSE.md"><img alt="License: free add-on under the NOLF EULA" src="https://img.shields.io/badge/license-free%20add--on%20(NOLF%20EULA)-8957e5?style=flat-square&labelColor=30363d"></a>
-  <a href="../../releases/latest"><img alt="Release: v0.9" src="https://img.shields.io/badge/release-v0.9-d29922?style=flat-square&labelColor=30363d"></a>
+  <a href="../../releases/latest"><img alt="Release: v1.0" src="https://img.shields.io/badge/release-v1.0-d29922?style=flat-square&labelColor=30363d"></a>
   <a href="../../releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/alex-286/nolf-retro-modernizer/total?style=flat-square&label=downloads&color=2ea043&labelColor=30363d"></a>
 </p>
 
@@ -34,12 +34,12 @@ such as a console.
 
 **Creator:** Alexander Schmidt, <alex-286@web.de>
 
-**Version:** 0.9 (first release)
+**Version:** 1.0
 
 *This add-on is not made by or supported by Monolith Productions, or any of its
 affiliates and subsidiaries.*
 
-> **Status:** version 0.9 is the first public release. Download it from the
+> **Status:** version 1.0 is the current release. Download it from the
 > [Releases](../../releases) page. Please report problems via
 > [Issues](../../issues).
 
@@ -77,7 +77,7 @@ any time.
 
    Enable **Always specify these command line parameters** and click **OK**.
 4. Click **Start**. The opening screen shows
-   *NOLF Retro Modernizer v0.9* when the patch is loaded.
+   *NOLF Retro Modernizer v1.0* when the patch is loaded.
 5. In the game, choose a widescreen resolution under **Options → Display**.
 
 If you start `NOLF.exe` yourself instead of using the Launcher, pass the same
@@ -120,6 +120,7 @@ command line and delete the file. No original game file is changed.
 | FPS counter | Not present | Bottom-left "Framerate" display (`ShowFramerate`, default off) |
 | Console | Not present | Opens with **Shift+Esc**, or with a key you bind under *Customize Controls → Toggle Console*; backdrop selectable with `ConsoleBackdrop` |
 | Popup text | Closed with Escape or the activate key | Can also be closed with the right mouse button |
+| Crouch toggle | Hold the crouch key | **Toggle Crouch** control keeps you crouched until you press it again; bind a key under *Customize Controls → Toggle Crouch* (no default binding). Released when a level or saved game is loaded |
 | Ammo selection | Always switches to the best ammo type | Remembers the last used ammo type per weapon (until the game is restarted) and falls back to the best ammo when it runs out |
 
 ## Settings and console commands
@@ -140,8 +141,8 @@ options menu. `FramerateLock` is always active in multiplayer.
 ### Console
 
 - **Shift+Esc** opens the console; **Esc** closes it. To use a dedicated key,
-  open **Customize Controls**, scroll to the last entry (**Toggle Console**)
-  and bind a key such as the tilde/backtick key. The retail game has no
+  open **Customize Controls**, scroll to **Toggle Console** near the end of
+  the list and bind a key such as the tilde/backtick key. The retail game has no
   default binding.
 - `Help` lists the available commands, `Cheats` lists the cheat codes, and
   `WriteToDebugLog` appends the console history to the debug log.
@@ -183,7 +184,10 @@ re-implemented for Visual C++ 2005 and legacy Windows: the framerate cap, FPS
 counter and console. The Shift+Esc console
 shortcut, right-click popup closing, per-weapon ammo memory and the scope
 borders for sunglasses zoom are taken from its
-[pull request #55](https://github.com/haekb/nolf1-modernizer/pull/55). NOLF
+[pull request #55](https://github.com/haekb/nolf1-modernizer/pull/55). The
+crouch toggle follows the
+[NOLF Modernizer with crouch toggle](https://www.moddb.com/games/no-one-lives-forever/downloads/nolf-modernizer-with-crouch-toggle-v10)
+mod on ModDB. NOLF
 is a trademark of its respective owners (Monolith Productions / Warner Bros.).
 
 ## Legal
