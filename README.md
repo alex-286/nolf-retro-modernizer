@@ -185,9 +185,9 @@ counter and console. The Shift+Esc console
 shortcut, right-click popup closing, per-weapon ammo memory and the scope
 borders for sunglasses zoom are taken from its
 [pull request #55](https://github.com/haekb/nolf1-modernizer/pull/55). The
-crouch toggle follows the
-[NOLF Modernizer with crouch toggle](https://www.moddb.com/games/no-one-lives-forever/downloads/nolf-modernizer-with-crouch-toggle-v10)
-mod on ModDB. NOLF
+crouch toggle follows
+[NOLF Modernizer w/ Crouch Toggle](https://www.moddb.com/games/no-one-lives-forever/downloads/nolf-modernizer-with-crouch-toggle-v10)
+by shellcracker. NOLF
 is a trademark of its respective owners (Monolith Productions / Warner Bros.).
 
 ## Legal
