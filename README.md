@@ -1,4 +1,28 @@
-# NOLF Retro Modernizer
+<h3 align="center">
+  <img src="docs/images/logo.png" alt="NOLF Retro Modernizer" width="480">
+  <br>
+  Widescreen resolutions, a scaled menu and HUD, and a console for the original
+  <em>No One Lives Forever</em>, on Windows 98 SE, Windows XP and newer.
+</h3>
+
+<p align="center">
+  <a href="#requirements"><img alt="Platform: Windows 98 SE to 11 (x86)" src="https://img.shields.io/badge/platform-Windows%2098%20SE%20to%2011%20(x86)-0078D4?style=flat-square&labelColor=30363d"></a>
+  <a href="LICENSE.md"><img alt="License: free add-on under the NOLF EULA" src="https://img.shields.io/badge/license-free%20add--on%20(NOLF%20EULA)-8957e5?style=flat-square&labelColor=30363d"></a>
+  <a href="../../releases/latest"><img alt="Release: v0.9" src="https://img.shields.io/badge/release-v0.9-d29922?style=flat-square&labelColor=30363d"></a>
+  <a href="../../releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/alex-286/nolf-retro-modernizer/total?style=flat-square&label=downloads&color=2ea043&labelColor=30363d"></a>
+</p>
+
+<p align="center">
+  <a href="#requirements"><b>Requirements</b></a> ·
+  <a href="#installation"><b>Installation</b></a> ·
+  <a href="#screenshots"><b>Screenshots</b></a> ·
+  <a href="#features"><b>Features</b></a> ·
+  <a href="#settings-and-console-commands"><b>Settings and console commands</b></a> ·
+  <a href="#not-included"><b>Not included</b></a> ·
+  <a href="#troubleshooting"><b>Troubleshooting</b></a> ·
+  <a href="#credits"><b>Credits</b></a> ·
+  <a href="#legal"><b>Legal</b></a>
+</p>
 
 A free modernization patch for **No One Lives Forever** (NOLF) that runs on
 legacy systems such as **Windows 98 SE and Windows XP**. On modern Windows,
@@ -18,12 +42,6 @@ affiliates and subsidiaries.*
 > **Status:** version 0.9 is the first public release. Download it from the
 > [Releases](../../releases) page. Please report problems via
 > [Issues](../../issues).
-
-**Contents:** [Requirements](#requirements) · [Installation](#installation) ·
-[Screenshots](#screenshots) · [Features](#features) ·
-[Settings and console commands](#settings-and-console-commands) ·
-[Not included](#not-included) · [Troubleshooting](#troubleshooting) ·
-[Credits](#credits) · [Legal](#legal)
 
 ## About this repository
 

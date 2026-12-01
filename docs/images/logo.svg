@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1d2e"/>
+      <stop offset="1" stop-color="#0c0e18"/>
+    </linearGradient>
+    <pattern id="stripes" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <rect width="12" height="28" fill="#ffffff" opacity="0.035"/>
+    </pattern>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a5a0c"/>
+      <stop offset="0.35" stop-color="#f7dc6a"/>
+      <stop offset="0.6" stop-color="#d9a923"/>
+      <stop offset="1" stop-color="#6e500a"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe58a"/>
+      <stop offset="0.5" stop-color="#e0b030"/>
+      <stop offset="1" stop-color="#9a7414"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7d0c1a"/>
+      <stop offset="0.4" stop-color="#ee4a5a"/>
+      <stop offset="0.65" stop-color="#c81e33"/>
+      <stop offset="1" stop-color="#6a0a16"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="18" y="18" width="924" height="364" rx="28"/></clipPath>
+    <g id="lipstick">
+      <!-- bullet -->
+      <path d="M-27 -38 V-80 Q-27 -92 -15 -97 L17 -111 Q27 -115 27 -104 V-38 Z"/>
+      <!-- collar, tube, groove, tube, base -->
+      <rect x="-33" y="-40" width="66" height="16" rx="2"/>
+      <rect x="-37" y="-26" width="74" height="58" rx="2"/>
+      <rect x="-39" y="30" width="78" height="9" rx="2"/>
+      <rect x="-37" y="37" width="74" height="56" rx="2"/>
+      <rect x="-43" y="90" width="86" height="20" rx="3"/>
+    </g>
+  </defs>
+
+  <!-- frame -->
+  <rect x="4" y="4" width="952" height="392" rx="40" fill="#0a0a10"/>
+  <rect x="10" y="10" width="940" height="380" rx="35" fill="url(#goldV)"/>
+  <g clip-path="url(#panel)">
+    <rect x="18" y="18" width="924" height="364" fill="url(#bg)"/>
+    <rect x="18" y="18" width="924" height="364" fill="url(#stripes)"/>
+  </g>
+
+  <!-- emblem: lipstick in the crosshair -->
+  <g transform="translate(225 200)">
+    <circle r="148" fill="#0a0a10"/>
+    <circle r="138" fill="none" stroke="url(#goldV)" stroke-width="16"/>
+    <circle r="124" fill="#14162a"/>
+    <circle r="118" fill="none" stroke="#d61f36" stroke-width="5"/>
+    <g stroke="#d9a923" stroke-width="5">
+      <path d="M0 -118 V-92 M0 118 V92 M-118 0 H-92 M118 0 H92"/>
+    </g>
+    <g transform="rotate(-32) scale(0.86)">
+      <use href="#lipstick" transform="translate(9 8)" fill="#000" opacity="0.55"/>
+      <g>
+        <path d="M-27 -38 V-80 Q-27 -92 -15 -97 L17 -111 Q27 -115 27 -104 V-38 Z" fill="url(#red)"/>
+        <rect x="-33" y="-40" width="66" height="16" rx="2" fill="url(#goldH)"/>
+        <rect x="-37" y="-26" width="74" height="58" rx="2" fill="url(#goldH)"/>
+        <rect x="-39" y="30" width="78" height="9" rx="2" fill="#7a5a0c"/>
+        <rect x="-37" y="37" width="74" height="56" rx="2" fill="url(#goldH)"/>
+        <rect x="-43" y="90" width="86" height="20" rx="3" fill="url(#goldH)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- title -->
+  <g transform="translate(655 0)" text-anchor="middle">
+    <g font-family="Impact, 'Arial Black', sans-serif" font-size="168" letter-spacing="14">
+      <text x="14" y="218" fill="#000" opacity="0.6">NOLF</text>
+      <text x="7" y="211" fill="url(#goldV)" stroke="#0a0a10" stroke-width="10" stroke-linejoin="round" paint-order="stroke">NOLF</text>
+    </g>
+    <rect x="-238" y="238" width="476" height="5" fill="#d61f36"/>
+    <text x="4" y="292" font-family="Bahnschrift, 'Segoe UI', sans-serif" font-weight="700"
+          font-size="39" letter-spacing="8" fill="#f4ead2">RETRO MODERNIZER</text>
+  </g>
+</svg>
