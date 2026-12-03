@@ -8,7 +8,7 @@
 <p align="center">
   <a href="#requirements"><img alt="Platform: Windows 98 SE to 11 (x86)" src="https://img.shields.io/badge/platform-Windows%2098%20SE%20to%2011%20(x86)-0078D4?style=flat-square&labelColor=30363d"></a>
   <a href="LICENSE.md"><img alt="License: free add-on under the NOLF EULA" src="https://img.shields.io/badge/license-free%20add--on%20(NOLF%20EULA)-8957e5?style=flat-square&labelColor=30363d"></a>
-  <a href="../../releases/latest"><img alt="Release: v1.0" src="https://img.shields.io/badge/release-v1.0-d29922?style=flat-square&labelColor=30363d"></a>
+  <a href="../../releases/latest"><img alt="Release: v1.1" src="https://img.shields.io/badge/release-v1.1-d29922?style=flat-square&labelColor=30363d"></a>
   <a href="../../releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/alex-286/nolf-retro-modernizer/total?style=flat-square&label=downloads&color=2ea043&labelColor=30363d"></a>
 </p>
 
@@ -34,12 +34,12 @@ such as a console.
 
 **Creator:** Alexander Schmidt, <alex-286@web.de>
 
-**Version:** 1.0
+**Version:** 1.1
 
 *This add-on is not made by or supported by Monolith Productions, or any of its
 affiliates and subsidiaries.*
 
-> **Status:** version 1.0 is the current release. Download it from the
+> **Status:** version 1.1 is the current release. Download it from the
 > [Releases](../../releases) page. Please report problems via
 > [Issues](../../issues).
 
@@ -77,7 +77,7 @@ any time.
 
    Enable **Always specify these command line parameters** and click **OK**.
 4. Click **Start**. The opening screen shows
-   *NOLF Retro Modernizer v1.0* when the patch is loaded.
+   *NOLF Retro Modernizer v1.1* when the patch is loaded.
 5. In the game, choose a widescreen resolution under **Options → Display**.
 
 If you start `NOLF.exe` yourself instead of using the Launcher, pass the same
