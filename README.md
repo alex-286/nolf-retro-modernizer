@@ -116,7 +116,7 @@ command line and delete the file. No original game file is changed.
 | Feature | Original NOLF | This patch |
 | --- | --- | --- |
 | Interface options | Not present | New **Interface** folder with a HUD scale slider (`UIScale`) and a cinematic aspect ratio toggle (`RestrictCinematicsTo4x3`) |
-| Framerate cap | Uncapped | 60 fps in menus and gameplay (`FramerateLock`, default on; always on in multiplayer) |
+| Framerate cap | Uncapped | 60 fps in menus and gameplay (`FramerateLock`, default on) |
 | FPS counter | Not present | Bottom-left "Framerate" display (`ShowFramerate`, default off) |
 | Console | Not present | Opens with **Shift+Esc**, or with a key you bind under *Customize Controls → Toggle Console*; backdrop selectable with `ConsoleBackdrop` |
 | Popup text | Closed with Escape or the activate key | Can also be closed with the right mouse button |
@@ -136,7 +136,7 @@ Enter these in the console, or set them in `autoexec.cfg`.
 | `ConsoleBackdrop` | INT | Console backdrop: `0` the patch's own image, `1` the game's blank tag, `2` solid black | `0` |
 
 `RestrictCinematicsTo4x3` and `UIScale` are also available in the **Interface**
-options menu. `FramerateLock` is always active in multiplayer.
+options menu.
 
 ### Console
 
@@ -148,13 +148,15 @@ options menu. `FramerateLock` is always active in multiplayer.
   `WriteToDebugLog` appends the console history to the debug log.
 - Commands run on the client only. Server-side console programs are not
   available, because the retail `Object.lto` does not support them.
-- The console is disabled in multiplayer.
 
 ## Not included
 
 This patch changes only the client side of the game. The following are not
 part of it:
 
+- Multiplayer. The patched game cannot host or join multiplayer games: the
+  1.003 server only accepts the original game client. To play multiplayer,
+  start the game without `NOLF-RETRO-MODERNIZER.REZ` (see Troubleshooting).
 - Server-side changes, including the NOLF Modernizer's server-side framerate
   lock.
 - The Modernizer's "Lock Framerate" and "Display Framerate" menu options (the
@@ -172,6 +174,10 @@ part of it:
   that the **Command line** contains `-rez NOLF-RETRO-MODERNIZER.REZ`, that
   the file name matches the file in the game folder, and that **Always
   specify these command line parameters** is enabled.
+- **"Disconnected from server" or a multiplayer notice when hosting or
+  joining:** multiplayer does not work with the patch. Remove
+  `-rez NOLF-RETRO-MODERNIZER.REZ` from the Launcher's **Command line** while
+  you play multiplayer, and add it back afterwards.
 - **Debug log:** the patch writes `RetroDebug.log` into the game's working
   directory, and the file is overwritten on every launch. Please attach it to
   bug reports, together with your Windows version and resolution.
