@@ -27,7 +27,8 @@
 A free modernization patch for **No One Lives Forever** (NOLF) that runs on
 legacy systems such as **Windows 98 SE and Windows XP**. On modern Windows,
 the [NOLF Modernizer](https://github.com/haekb/nolf1-modernizer) is the better
-choice.
+choice, and on Windows 7 SP1 or newer the patch says so once when the main menu
+first opens.
 
 The patch adds widescreen resolutions, a scaled menu and HUD, and new features
 such as a console.
@@ -179,8 +180,9 @@ part of it:
   `-rez NOLF-RETRO-MODERNIZER.REZ` from the Launcher's **Command line** while
   you play multiplayer, and add it back afterwards.
 - **Debug log:** the patch writes `RetroDebug.log` into the game's working
-  directory, and the file is overwritten on every launch. Please attach it to
-  bug reports, together with your Windows version and resolution.
+  directory, and the file is overwritten on every launch. It also records your
+  Windows version. Please attach it to bug reports, together with your
+  resolution.
 
 ## Credits
 
