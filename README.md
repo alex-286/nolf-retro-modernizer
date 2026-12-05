@@ -105,7 +105,7 @@ command line and delete the file. No original game file is changed.
 
 | Feature | Original NOLF | This patch |
 | --- | --- | --- |
-| Resolutions | Only 4:3 modes | Widescreen modes such as 1920x1080 are selectable |
+| Resolutions | Only 4:3 modes | Widescreen modes such as 1920x1080 are selectable, up to 2048 pixels in width and height (see Troubleshooting) |
 | Menus | Stretched to the full screen | Centered 640x480 canvas scaled to the screen height; the areas beside it are shaded. 3D menu models and backdrops stay aligned |
 | Menu arrows | Fixed-size bitmaps | Scaled Back/Continue arrows with matching mouse hit-testing |
 | HUD, crosshairs, loading screens | Fixed 4:3 layout | Scaled for the current resolution; the interface refreshes after a resolution change |
@@ -175,6 +175,13 @@ part of it:
   that the **Command line** contains `-rez NOLF-RETRO-MODERNIZER.REZ`, that
   the file name matches the file in the game folder, and that **Always
   specify these command line parameters** is enabled.
+- **"This resolution could not be set":** the game's original Direct3D 7
+  renderer supports at most 2048 pixels in width and height. On current
+  Windows, modes such as 2560x1440 or 3840x2160 are listed but refused, and
+  the game keeps the previous resolution. Choose 1920x1080, 1920x1200 or
+  another mode up to 2048x2048. For higher resolutions on current Windows,
+  the [NOLF Modernizer](https://github.com/haekb/nolf1-modernizer) is the
+  better choice.
 - **"Disconnected from server" or a multiplayer notice when hosting or
   joining:** multiplayer does not work with the patch. Remove
   `-rez NOLF-RETRO-MODERNIZER.REZ` from the Launcher's **Command line** while
